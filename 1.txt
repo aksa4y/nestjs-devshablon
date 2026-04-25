@@ -1,0 +1,11 @@
+# 1. Полностью удалить всё
+docker compose down -v
+
+# 2. Удалить образ
+docker rmi nestjs-boilerplate-main-api
+
+# 3. Пересобрать БЕЗ кэша
+docker compose build --no-cache
+
+# 4. Запустить
+docker compose up -d
